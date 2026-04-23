@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Módulos de Bitcoin para latinos en USA: seguridad, compra segura, plan y herramientas. Acompañamiento en español." />
+  <title>NexoAcademy | Módulos de Bitcoin (Seguridad, Compra, Plan, Herramientas)</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-glass fixed-top" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <span class="brand-logo-wrap" aria-hidden="true">
+          <img class="brand-logo" src="img/logo.png" alt="NexoAcademy" onerror="this.style.display='none'; this.closest('.brand-logo-wrap').style.display='none'; this.closest('a').querySelector('.brand-mark').style.display='inline-block';" />
+        </span>
+        <span class="brand-mark" aria-hidden="true" style="display:none"></span>
+        <span class="fw-semibold">NexoAcademy</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="modulo-1.html" data-i18n="nav.module1">Módulo 1</a></li>
+          <li class="nav-item"><a class="nav-link" href="modulo-2.html" data-i18n="nav.module2">Módulo 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="modulo-3.html" data-i18n="nav.module3">Módulo 3</a></li>
+          <li class="nav-item"><a class="nav-link" href="modulo-4.html" data-i18n="nav.module4">Módulo 4</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobre.html" data-i18n="nav.about">Sobre NexoAcademy</a></li>
+          <li class="nav-item"><a class="nav-link" href="#registro">Registro</a></li>
+
+          <li class="nav-item ms-lg-2">
+            <div class="btn-group lang-toggle" role="group" aria-label="Idioma">
+              <button type="button" class="btn btn-outline-light btn-sm" id="langEs" aria-pressed="true">ES</button>
+              <button type="button" class="btn btn-outline-light btn-sm" id="langEn" aria-pressed="false">EN</button>
+            </div>
+          </li>
+
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary btn-sm px-3" href="sms:+19045376790">
+              <span data-i18n="nav.cta">Enviar SMS</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="top" class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7" id="contenido">
+          <div class="badge badge-soft mb-3" data-aos="fade-up" data-aos-delay="50">
+            <i class="bi bi-translate me-2"></i>
+            <span data-i18n="hero.badge">En español. Paso a paso. Enfocado en seguridad.</span>
+          </div>
+          <h1 class="display-5 fw-bold lh-sm" data-aos="fade-up" data-aos-delay="120">
+            <span data-i18n="hero.title">Bitcoin para tu vida: 4 módulos clave</span>
+          </h1>
+          <p class="lead text-body-secondary mt-3" data-aos="fade-up" data-aos-delay="180">
+            <span data-i18n="hero.lead">
+              Si tienes más de 40, trabajas duro y quieres aprender bien (sin "humo"), esta guía es para ti.
+              Te explico lo esencial con ejemplos y te acompaño para que tomes decisiones con calma.
+            </span>
+          </p>
+
+          <div class="d-flex flex-column flex-sm-row gap-3 mt-4" data-aos="fade-up" data-aos-delay="240">
+            <a class="btn btn-primary btn-lg" href="modulo-1.html">
+              <span data-i18n="hero.primaryCta">Empezar por el módulo 1</span>
+              <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+            <a class="btn btn-outline-light btn-lg" href="#sobre"><span data-i18n="hero.secondaryCta">Conóceme</span></a>
+          </div>
+
+          <div class="hero-proof mt-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="d-flex align-items-center gap-3">
+              <div class="avatar-stack" aria-hidden="true">
+                <span class="avatar"></span>
+                <span class="avatar"></span>
+                <span class="avatar"></span>
+              </div>
+              <div class="small text-body-secondary">
+                <span data-i18n="hero.proof">Para latinos en USA. Explicaciones claras. Acompañamiento 1:1 disponible.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="hero-card" data-aos="zoom-in" data-aos-delay="160">
+            <div class="d-flex align-items-start justify-content-between">
+              <div>
+                <div class="text-uppercase small text-body-secondary" data-i18n="hero.card.kicker">Ruta modular</div>
+                <div class="h4 mb-0" data-i18n="hero.card.title">4 módulos, sin estrés</div>
+              </div>
+              <span class="pill" data-i18n="hero.card.pill">Guía</span>
+            </div>
+
+            <hr class="my-4" />
+
+            <div class="vstack gap-3">
+              <div class="d-flex gap-3">
+                <div class="icon-circle"><i class="bi bi-shield-check"></i></div>
+                <div>
+                  <div class="fw-semibold" data-i18n="hero.card.item1.title">1) Protección y Seguridad</div>
+                  <div class="small text-body-secondary" data-i18n="hero.card.item1.desc">Cómo no perder dinero, estafas, 2FA y custodia.</div>
+                </div>
+              </div>
+              <div class="d-flex gap-3">
+                <div class="icon-circle"><i class="bi bi-bag-check"></i></div>
+                <div>
+                  <div class="fw-semibold" data-i18n="hero.card.item2.title">2) Primera Compra Segura</div>
+                  <div class="small text-body-secondary" data-i18n="hero.card.item2.desc">Apps, pasos, KYC y errores comunes.</div>
+                </div>
+              </div>
+              <div class="d-flex gap-3">
+                <div class="icon-circle"><i class="bi bi-diagram-3"></i></div>
+                <div>
+                  <div class="fw-semibold" data-i18n="hero.card.item3.title">3) Plan y Estrategia</div>
+                  <div class="small text-body-secondary" data-i18n="hero.card.item3.desc">Ahorro, gestión de riesgo, cuándo comprar/vender.</div>
+                </div>
+              </div>
+              <div class="d-flex gap-3">
+                <div class="icon-circle"><i class="bi bi-tools"></i></div>
+                <div>
+                  <div class="fw-semibold" data-i18n="hero.card.item4.title">4) Herramientas Prácticas</div>
+                  <div class="small text-body-secondary" data-i18n="hero.card.item4.desc">Wallets, exchanges y apps recomendadas.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="d-grid mt-4">
+              <a class="btn btn-primary" href="modulo-1.html"><span data-i18n="hero.card.cta">Quiero empezar ya</span></a>
+            </div>
+            <div class="small text-body-secondary mt-2" data-i18n="hero.card.note">Enfocado en claridad, calma y seguridad.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-3 mt-5" id="resultados">
+        <div class="col-12 col-lg-4" data-aos="fade-up" data-aos-delay="60">
+          <div class="stat">
+            <div class="stat-value" data-i18n="stats.simple.value">Simple</div>
+            <div class="stat-label" data-i18n="stats.simple.label">Explicado con palabras normales</div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4" data-aos="fade-up" data-aos-delay="120">
+          <div class="stat">
+            <div class="stat-value" data-i18n="stats.safe.value">Seguro</div>
+            <div class="stat-label" data-i18n="stats.safe.label">Enfoque fuerte en estafas y protección</div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-4" data-aos="fade-up" data-aos-delay="180">
+          <div class="stat">
+            <div class="stat-value" data-i18n="stats.guided.value">Acompañado</div>
+            <div class="stat-label" data-i18n="stats.guided.label">Si quieres, te guío paso a paso</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="modulos" class="section">
+      <div class="container">
+        <div class="row align-items-end g-4">
+          <div class="col-lg-8" data-aos="fade-up">
+            <div class="eyebrow" data-i18n="modules.eyebrow">Módulos</div>
+            <h2 class="section-title" data-i18n="modules.title">Elige tu punto de partida</h2>
+            <p class="section-subtitle" data-i18n="modules.subtitle">
+              Cada módulo se enfoca en una necesidad real. Puedes empezar por el que más te preocupa o seguirlos en orden.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="60">
+            <div class="card card-neo h-100 module-card">
+              <div class="card-body">
+                <div class="module-number">1</div>
+                <h3 class="h5 mb-2" data-i18n="modules.m1.title">Protección y Seguridad</h3>
+                <p class="text-body-secondary mb-3" data-i18n="modules.m1.desc">Aprende a evitar estafas, configurar 2FA, proteger tus claves y cuándo usar custodia propia.</p>
+                <a class="btn btn-outline-light btn-sm" href="modulo-1.html">
+                  <span data-i18n="modules.m1.cta">Ir al módulo</span>
+                  <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="120">
+            <div class="card card-neo h-100 module-card">
+              <div class="card-body">
+                <div class="module-number">2</div>
+                <h3 class="h5 mb-2" data-i18n="modules.m2.title">Primera Compra Segura</h3>
+                <p class="text-body-secondary mb-3" data-i18n="modules.m2.desc">Apps confiables, proceso KYC, métodos de pago y errores comunes al comprar por primera vez.</p>
+                <a class="btn btn-outline-light btn-sm" href="modulo-2.html">
+                  <span data-i18n="modules.m2.cta">Ir al módulo</span>
+                  <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="180">
+            <div class="card card-neo h-100 module-card">
+              <div class="card-body">
+                <div class="module-number">3</div>
+                <h3 class="h5 mb-2" data-i18n="modules.m3.title">Plan y Estrategia</h3>
+                <p class="text-body-secondary mb-3" data-i18n="modules.m3.desc">Cómo planificar ahorro, gestionar riesgo y tomar decisiones sin pánico ni FOMO.</p>
+                <a class="btn btn-outline-light btn-sm" href="modulo-3.html">
+                  <span data-i18n="modules.m3.cta">Ir al módulo</span>
+                  <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="240">
+            <div class="card card-neo h-100 module-card">
+              <div class="card-body">
+                <div class="module-number">4</div>
+                <h3 class="h5 mb-2" data-i18n="modules.m4.title">Herramientas Prácticas</h3>
+                <p class="text-body-secondary mb-3" data-i18n="modules.m4.desc">Wallets recomendadas, exchanges confiables y apps para seguimiento y seguridad.</p>
+                <a class="btn btn-outline-light btn-sm" href="modulo-4.html">
+                  <span data-i18n="modules.m4.cta">Ir al módulo</span>
+                  <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section section-alt">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5" data-aos="fade-up">
+            <div class="profile-card">
+              <div class="profile-photo-wrap">
+                <img class="profile-photo" src="img/julio.jpeg" alt="" loading="lazy" onerror="this.style.display='none'; this.closest('.profile-photo-wrap').style.display='none';" />
+              </div>
+              <div class="mt-3">
+                <div class="eyebrow" data-i18n="about.eyebrow">Sobre mí</div>
+                <h2 class="section-title mb-2" data-i18n="about.title">Hola, soy Julian Geovo</h2>
+                <div class="tag tag-solid d-inline-flex align-items-center gap-2 mb-3">
+                  <i class="bi bi-award"></i>
+                  <span data-i18n="about.exp">+15 años en el ecosistema de activos digitales</span>
+                </div>
+                <p class="section-subtitle mb-0" data-i18n="about.subtitle">Te ayudo a entender Bitcoin con calma, sin presión y con foco en seguridad.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="80">
+            <div class="card card-neo">
+              <div class="card-body p-4 p-md-5">
+                <p class="text-body-secondary" data-i18n="about.body">He acompañado a personas (especialmente latinos en USA 40+) a dar sus primeros pasos: entender lo básico, comprar de forma correcta y evitar estafas. Mi estilo es simple y directo: te explico el "por qué", te doy un plan y te ayudo a ejecutar.</p>
+
+                <div class="row g-3 mt-1">
+                  <div class="col-md-6">
+                    <div class="feature h-100">
+                      <div class="feature-icon"><i class="bi bi-shield-check"></i></div>
+                      <div>
+                        <div class="fw-semibold" data-i18n="about.f1.title">Seguridad primero</div>
+                        <div class="text-body-secondary" data-i18n="about.f1.desc">Buenas prácticas, 2FA, enlaces, estafas y custodia.</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="feature h-100">
+                      <div class="feature-icon"><i class="bi bi-diagram-3"></i></div>
+                      <div>
+                        <div class="fw-semibold" data-i18n="about.f2.title">Plan claro</div>
+                        <div class="text-body-secondary" data-i18n="about.f2.desc">Paso a paso, sin tecnicismos y con decisiones tranquilas.</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-4">
+                  <a class="btn btn-primary" href="#contacto"><span data-i18n="about.cta">Cuéntame tu caso</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6" data-aos="fade-up">
+            <h2 class="section-title" data-i18n="contact.title">Agenda una llamada</h2>
+            <p class="section-subtitle" data-i18n="contact.subtitle">Cuéntame tu nivel y tu objetivo. Te recomiendo el mejor plan y el siguiente paso.</p>
+
+            <div class="vstack gap-3">
+              <div class="contact-item">
+                <i class="bi bi-envelope"></i>
+                <div>
+                  <div class="fw-semibold" data-i18n="contact.email">Email</div>
+                  <div class="text-body-secondary">nexocryptoconsulting@gmail.com</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="bi bi-chat-dots"></i>
+                <div>
+                  <div class="fw-semibold" data-i18n="contact.whatsapp">SMS</div>
+                  <div class="text-body-secondary"><a class="footer-link ms-0" href="sms:+19045376790">+1 904 537 6790</a></div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="bi bi-clock"></i>
+                <div>
+                  <div class="fw-semibold" data-i18n="contact.hours">Horario</div>
+                  <div class="text-body-secondary" data-i18n="contact.hoursValue">Lun-Vie, 9:00-18:00</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="80">
+            <div class="card card-neo">
+              <div class="card-body p-4 p-md-5">
+                <form class="needs-validation" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label class="form-label" for="nombre">Nombre</label>
+                      <input class="form-control" id="nombre" name="nombre" placeholder="Tu nombre" required />
+                      <div class="invalid-feedback">Ingresa tu nombre.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="email">Email</label>
+                      <input class="form-control" id="email" name="email" type="email" placeholder="tu@email.com" required />
+                      <div class="invalid-feedback">Ingresa un email válido.</div>
+                    </div>
+                                        <div class="col-12">
+                      <label class="form-label" for="mensaje">Objetivo</label>
+                      <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Ej: aprender a gestionar riesgo, crear plan, revisar estrategia..." required></textarea>
+                      <div class="invalid-feedback">Cuéntame tu objetivo.</div>
+                    </div>
+                    <div class="col-12 d-grid">
+                      <button class="btn btn-primary btn-lg" type="submit">
+                        <span>Enviar</span>
+                        <i class="bi bi-send ms-2"></i>
+                      </button>
+                    </div>
+                    <div class="col-12">
+                      <div class="small text-body-secondary" data-i18n="form.disclaimer">
+                        Al enviar aceptas ser contactado para coordinar la llamada. Puedes reemplazar este formulario por un plugin en WordPress.
+                      </div>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="registro" class="section section-alt">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10" data-aos="fade-up">
+            <div class="text-center mb-5">
+              <div class="badge bg-primary mb-3 px-3 py-2">
+                <i class="bi bi-star-fill me-2"></i>Registro Premium
+              </div>
+              <h2 class="section-title">Comienza tu viaje en Bitcoin</h2>
+              <p class="section-subtitle">Únete a la comunidad de latinos que están aprendiendo a invertir de forma segura y estratégica.</p>
+              
+              <!-- Progress Steps -->
+              <div class="progress-steps d-flex justify-content-center align-items-center mt-4">
+                <div class="step completed" data-step="1">
+                  <div class="step-circle">
+                    <i class="bi bi-person"></i>
+                  </div>
+                  <span class="step-label">Datos</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" data-step="2">
+                  <div class="step-circle">
+                    <i class="bi bi-currency-bitcoin"></i>
+                  </div>
+                  <span class="step-label">Inversión</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" data-step="3">
+                  <div class="step-circle">
+                    <i class="bi bi-graph-up"></i>
+                  </div>
+                  <span class="step-label">Experiencia</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" data-step="4">
+                  <div class="step-circle">
+                    <i class="bi bi-check-circle"></i>
+                  </div>
+                  <span class="step-label">Finalizar</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="card card-neo card-premium">
+              <div class="card-header-gradient">
+                <div class="d-flex align-items-center justify-content-between">
+                  <div>
+                    <h4 class="mb-1"><i class="bi bi-shield-check me-2"></i>Formulario Seguro</h4>
+                    <p class="text-white-50 mb-0 small">Tus datos están protegidos con encriptación SSL</p>
+                  </div>
+                  <div class="security-badges">
+                    <span class="badge bg-success me-1">
+                      <i class="bi bi-lock-fill"></i> SSL
+                    </span>
+                    <span class="badge bg-info">
+                      <i class="bi bi-shield-fill"></i> Seguro
+                    </span>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="card-body p-4 p-md-5">
+                <form id="registroForm" class="needs-validation" novalidate method="POST">
+                  <div class="row g-4">
+                    
+                    <!-- Sección 1: Información Personal -->
+                    <div class="col-12">
+                      <div class="section-header">
+                        <div class="section-icon">
+                          <i class="bi bi-person-circle"></i>
+                        </div>
+                        <div>
+                          <h5 class="mb-1">Información Personal</h5>
+                          <p class="text-muted small mb-0">Datos básicos para personalizar tu experiencia</p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                      <div class="mb-3">
+                        <label for="regNombre" class="form-label">
+                          <i class="bi bi-person me-2"></i>Nombre completo *
+                        </label>
+                        <input class="form-control form-control-lg" id="regNombre" name="regNombre" placeholder="Tu nombre completo" required />
+                        <div class="invalid-feedback">
+                          <i class="bi bi-exclamation-circle me-1"></i>Ingresa tu nombre completo.
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                      <div class="mb-3">
+                        <label for="regEmail" class="form-label">
+                          <i class="bi bi-envelope me-2"></i>Email *
+                        </label>
+                        <input class="form-control form-control-lg" id="regEmail" name="regEmail" type="email" placeholder="tu@email.com" required />
+                        <div class="invalid-feedback">
+                          <i class="bi bi-exclamation-circle me-1"></i>Ingresa un email válido.
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                      <div class="mb-3">
+                        <label for="regTelefono" class="form-label">
+                          <i class="bi bi-telephone me-2"></i>Teléfono *
+                        </label>
+                        <input class="form-control form-control-lg" id="regTelefono" name="regTelefono" type="tel" placeholder="+1 (555) 123-4567" required />
+                        <div class="invalid-feedback">
+                          <i class="bi bi-exclamation-circle me-1"></i>Ingresa tu número de teléfono.
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                      <div class="mb-3">
+                        <label for="regEdad" class="form-label">
+                          <i class="bi bi-calendar-date me-2"></i>Edad *
+                        </label>
+                        <input class="form-control form-control-lg" id="regEdad" name="regEdad" type="number" min="18" max="100" placeholder="35" required />
+                        <div class="invalid-feedback">
+                          <i class="bi bi-exclamation-circle me-1"></i>Ingresa tu edad (18+ años).
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Sección 2: Información de Inversión -->
+                    <div class="col-12 mt-4">
+                      <div class="section-header">
+                        <div class="section-icon bg-warning">
+                          <i class="bi bi-currency-bitcoin"></i>
+                        </div>
+                        <div>
+                          <h5 class="mb-1">Información de Inversión</h5>
+                          <p class="text-muted small mb-0">Para personalizar tu estrategia</p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                      <div class="mb-3">
+                        <label for="regInversion" class="form-label">
+                          <i class="bi bi-cash-stack me-2"></i>Valor de inversión *
+                        </label>
+                        <input type="text" class="form-control form-control-lg" id="regInversion" name="regInversion" placeholder="Ej: $5,000 - $10,000" required>
+                        <div class="form-text text-muted small">
+                          Ejemplos: Menos de $1,000, $1,000 - $5,000, $5,000 - $10,000, Más de $10,000
+                        </div>
+                        <div class="invalid-feedback">
+                          <i class="bi bi-exclamation-circle me-1"></i>Ingresa tu rango de inversión.
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                      <div class="mb-3">
+                        <label for="regProcedencia" class="form-label">
+                          <i class="bi bi-bank me-2"></i>Procedencia de fondos *
+                        </label>
+                        <input type="text" class="form-control form-control-lg" id="regProcedencia" name="regProcedencia" placeholder="Ej: Ahorros personales" required>
+                        <div class="form-text text-muted small">
+                          Ejemplos: Ahorros personales, Salario, Negocio, Inversiones, Herencia
+                        </div>
+                        <div class="invalid-feedback">
+                          <i class="bi bi-exclamation-circle me-1"></i>Ingresa la procedencia de tus fondos.
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Sección 3: Experiencia y Disponibilidad -->
+                    <div class="col-12 mt-4">
+                      <div class="section-header">
+                        <div class="section-icon bg-success">
+                          <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+                        <div>
+                          <h5 class="mb-1">Experiencia y Disponibilidad</h5>
+                          <p class="text-muted small mb-0">Para adaptar el contenido a tu nivel</p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                      <div class="mb-3">
+                        <label for="regExperiencia" class="form-label">
+                          <i class="bi bi-mortarboard me-2"></i>Experiencia con Bitcoin/cripto *
+                        </label>
+                        <input type="text" class="form-control form-control-lg" id="regExperiencia" name="regExperiencia" placeholder="Ej: Principiante" required>
+                        <div class="form-text text-muted small">
+                          Ejemplos: Sin experiencia, Principiante, Intermedio, Avanzado
+                        </div>
+                        <div class="invalid-feedback">
+                          <i class="bi bi-exclamation-circle me-1"></i>Ingresa tu nivel de experiencia.
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                      <div class="mb-3">
+                        <label for="regDisponibilidad" class="form-label">
+                          <i class="bi bi-clock me-2"></i>Disponibilidad para mentoría *
+                        </label>
+                        <input type="text" class="form-control form-control-lg" id="regDisponibilidad" name="regDisponibilidad" placeholder="Ej: Mañana 9:00-12:00" required>
+                        <div class="form-text text-muted small">
+                          Ejemplos: Mañana (9:00-12:00), Tarde (12:00-18:00), Noche (18:00-21:00), Fines de semana, Horario flexible
+                        </div>
+                        <div class="invalid-feedback">
+                          <i class="bi bi-exclamation-circle me-1"></i>Ingresa tu disponibilidad.
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Sección 4: Objetivos -->
+                    <div class="col-12 mt-4">
+                      <div class="section-header">
+                        <div class="section-icon bg-info">
+                          <i class="bi bi-bullseye"></i>
+                        </div>
+                        <div>
+                          <h5 class="mb-1">Tus Objetivos</h5>
+                          <p class="text-muted small mb-0">¿Qué quieres lograr? (Selecciona al menos uno)</p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div class="col-12">
+                      <div class="objectives-grid">
+                        <div class="objective-card">
+                          <input class="form-check-input" type="checkbox" value="aprender" id="obj1" name="regObjetivos">
+                          <label class="form-check-label" for="obj1">
+                            <div class="objective-icon">
+                              <i class="bi bi-book"></i>
+                            </div>
+                            <div class="objective-content">
+                              <div class="objective-title">Aprender a invertir seguro</div>
+                              <div class="objective-desc">Fundamentos y buenas prácticas</div>
+                            </div>
+                          </label>
+                        </div>
+                        
+                        <div class="objective-card">
+                          <input class="form-check-input" type="checkbox" value="diversificar" id="obj2" name="regObjetivos">
+                          <label class="form-check-label" for="obj2">
+                            <div class="objective-icon">
+                              <i class="bi bi-diagram-3"></i>
+                            </div>
+                            <div class="objective-content">
+                              <div class="objective-title">Diversificar mi portafolio</div>
+                              <div class="objective-desc">Estrategias de diversificación</div>
+                            </div>
+                          </label>
+                        </div>
+                        
+                        <div class="objective-card">
+                          <input class="form-check-input" type="checkbox" value="largo-plazo" id="obj3" name="regObjetivos">
+                          <label class="form-check-label" for="obj3">
+                            <div class="objective-icon">
+                              <i class="bi bi-calendar-check"></i>
+                            </div>
+                            <div class="objective-content">
+                              <div class="objective-title">Inversión a largo plazo</div>
+                              <div class="objective-desc">Planificación estratégica</div>
+                            </div>
+                          </label>
+                        </div>
+                        
+                        <div class="objective-card">
+                          <input class="form-check-input" type="checkbox" value="trading" id="obj4" name="regObjetivos">
+                          <label class="form-check-label" for="obj4">
+                            <div class="objective-icon">
+                              <i class="bi bi-graph-up"></i>
+                            </div>
+                            <div class="objective-content">
+                              <div class="objective-title">Aprender trading</div>
+                              <div class="objective-desc">Análisis y estrategias activas</div>
+                            </div>
+                          </label>
+                        </div>
+                        
+                        <div class="objective-card">
+                          <input class="form-check-input" type="checkbox" value="proteger" id="obj5" name="regObjetivos">
+                          <label class="form-check-label" for="obj5">
+                            <div class="objective-icon">
+                              <i class="bi bi-shield-check"></i>
+                            </div>
+                            <div class="objective-content">
+                              <div class="objective-title">Proteger mi patrimonio</div>
+                              <div class="objective-desc">Seguridad y preservación</div>
+                            </div>
+                          </label>
+                        </div>
+                      </div>
+                      <div class="invalid-feedback text-center mt-2">
+                        <i class="bi bi-exclamation-circle me-1"></i>Selecciona al menos un objetivo.
+                      </div>
+                    </div>
+
+                    <!-- Sección 5: Módulos de interés -->
+                    <div class="col-12 mt-4">
+                      <div class="section-header">
+                        <div class="section-icon bg-secondary">
+                          <i class="bi bi-journal-bookmark"></i>
+                        </div>
+                        <div>
+                          <h5 class="mb-1">Módulos de Interés</h5>
+                          <p class="text-muted small mb-0">¿Qué áreas te interesan más?</p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div class="col-12">
+                      <div class="modules-grid">
+                        <div class="module-card">
+                          <input class="form-check-input" type="checkbox" value="modulo1" id="mod1" name="regModulos">
+                          <label class="form-check-label" for="mod1">
+                            <div class="module-number">1</div>
+                            <div class="module-content">
+                              <div class="module-title">Protección y Seguridad</div>
+                              <div class="module-desc">Evita estafas y protege tus activos</div>
+                            </div>
+                          </label>
+                        </div>
+                        
+                        <div class="module-card">
+                          <input class="form-check-input" type="checkbox" value="modulo2" id="mod2" name="regModulos">
+                          <label class="form-check-label" for="mod2">
+                            <div class="module-number">2</div>
+                            <div class="module-content">
+                              <div class="module-title">Primera Compra Segura</div>
+                              <div class="module-desc">Apps, pasos y buenas prácticas</div>
+                            </div>
+                          </label>
+                        </div>
+                        
+                        <div class="module-card">
+                          <input class="form-check-input" type="checkbox" value="modulo3" id="mod3" name="regModulos">
+                          <label class="form-check-label" for="mod3">
+                            <div class="module-number">3</div>
+                            <div class="module-content">
+                              <div class="module-title">Plan y Estrategia</div>
+                              <div class="module-desc">Gestión de riesgo y decisiones</div>
+                            </div>
+                          </label>
+                        </div>
+                        
+                        <div class="module-card">
+                          <input class="form-check-input" type="checkbox" value="modulo4" id="mod4" name="regModulos">
+                          <label class="form-check-label" for="mod4">
+                            <div class="module-number">4</div>
+                            <div class="module-content">
+                              <div class="module-title">Herramientas Prácticas</div>
+                              <div class="module-desc">Wallets, exchanges y apps</div>
+                            </div>
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Comentarios adicionales -->
+                    <div class="col-12 mt-4">
+                      <div class="mb-3">
+                        <label for="regComentarios" class="form-label">
+                          <i class="bi bi-chat-text me-2"></i>Comentarios adicionales
+                        </label>
+                        <textarea class="form-control form-control-lg" id="regComentarios" name="regComentarios" rows="3" placeholder="Cuéntame cualquier otra información relevante..."></textarea>
+                      </div>
+                    </div>
+
+                    <!-- Términos y condiciones -->
+                    <div class="col-12 mt-4">
+                      <div class="terms-card">
+                        <div class="form-check">
+                          <input class="form-check-input" type="checkbox" value="acepto" id="terminos" name="terminos" required>
+                          <label class="form-check-label d-flex align-items-start" for="terminos">
+                            <span class="me-2">Acepto los <a href="terminos.html" class="text-primary text-decoration-underline" target="_blank">términos y condiciones</a> y la <a href="politica-privacidad.html" class="text-primary text-decoration-underline" target="_blank">política de privacidad</a> *</span>
+                          </label>
+                          <div class="invalid-feedback">
+                            <i class="bi bi-exclamation-circle me-1"></i>Debes aceptar los términos y condiciones.
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Botones -->
+                    <div class="col-12 d-grid gap-3 d-md-flex justify-content-md-center mt-5">
+                      <button class="btn btn-primary btn-lg px-5 py-3 submit-btn" type="submit">
+                        <i class="bi bi-rocket-takeoff me-2"></i>
+                        <span>Completar Registro</span>
+                        <span class="btn-shine"></span>
+                      </button>
+                      <button class="btn btn-outline-secondary btn-lg px-5 py-3" type="reset">
+                        <i class="bi bi-arrow-clockwise me-2"></i>
+                        <span>Limpiar Formulario</span>
+                      </button>
+                    </div>
+
+                    <!-- Mensaje de confirmación -->
+                    <div class="col-12">
+                      <div class="alert alert-success alert-custom mt-4 d-none" id="registroExito">
+                        <div class="d-flex align-items-center">
+                          <div class="alert-icon">
+                            <i class="bi bi-check-circle-fill"></i>
+                          </div>
+                          <div>
+                            <strong>¡Registro completado con éxito!</strong><br>
+                            <small class="text-white-50">Te contactaremos pronto para coordinar los siguientes pasos.</small>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-6">
+          <div class="d-flex align-items-center gap-2">
+            <span class="brand-logo-wrap" aria-hidden="true">
+              <img class="brand-logo" src="img/logo.png" alt="NexoAcademy" onerror="this.style.display='none'; this.closest('.brand-logo-wrap').style.display='none'; this.closest('.d-flex').querySelector('.brand-mark').style.display='inline-block';" />
+            </span>
+            <span class="brand-mark" aria-hidden="true" style="display:none"></span>
+            <div>
+              <div class="fw-semibold">NexoAcademy</div>
+              <div class="small text-body-secondary">Educación crypto | Gestión de riesgo | Mentorías</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a class="footer-link" href="modulo-1.html" data-i18n="footer.module1">Seguridad</a>
+          <a class="footer-link" href="modulo-2.html" data-i18n="footer.module2">Compra</a>
+          <a class="footer-link" href="modulo-3.html" data-i18n="footer.module3">Plan</a>
+          <a class="footer-link" href="modulo-4.html" data-i18n="footer.module4">Herramientas</a>
+          <a class="footer-link" href="#sobre" data-i18n="footer.about">Sobre mí</a>
+          <a class="footer-link" href="#contacto" data-i18n="footer.contact">Contacto</a>
+          <a class="footer-link" href="#registro">Registro</a>
+        </div>
+      </div>
+
+      <hr class="my-4" />
+
+      <div class="d-flex flex-column flex-md-row justify-content-between gap-2">
+        <div class="small text-body-secondary">© <span id="year"></span> <span data-i18n="footer.rights">NexoAcademy. Todos los derechos reservados.</span></div>
+        <div class="small text-body-secondary" data-i18n="footer.notice">Aviso: contenido educativo. No es asesoría financiera.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
